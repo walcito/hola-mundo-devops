@@ -1,0 +1,18 @@
+{
+  "name": "hola-mundo-devops",
+  "version": "1.0.0",
+  "description": "Practica final DevOps CI/CD con GitHub Actions, Docker Hub y Render",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --verbose"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
